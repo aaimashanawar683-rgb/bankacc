@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.35906.104 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "bank acc", "bank acc\bank acc.vcxproj", "{F0A39FD6-70BE-43AA-A581-3DF59F5B5D0F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F0A39FD6-70BE-43AA-A581-3DF59F5B5D0F}.Debug|x64.ActiveCfg = Debug|x64
+		{F0A39FD6-70BE-43AA-A581-3DF59F5B5D0F}.Debug|x64.Build.0 = Debug|x64
+		{F0A39FD6-70BE-43AA-A581-3DF59F5B5D0F}.Debug|x86.ActiveCfg = Debug|Win32
+		{F0A39FD6-70BE-43AA-A581-3DF59F5B5D0F}.Debug|x86.Build.0 = Debug|Win32
+		{F0A39FD6-70BE-43AA-A581-3DF59F5B5D0F}.Release|x64.ActiveCfg = Release|x64
+		{F0A39FD6-70BE-43AA-A581-3DF59F5B5D0F}.Release|x64.Build.0 = Release|x64
+		{F0A39FD6-70BE-43AA-A581-3DF59F5B5D0F}.Release|x86.ActiveCfg = Release|Win32
+		{F0A39FD6-70BE-43AA-A581-3DF59F5B5D0F}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {ED2367AC-C2A1-475B-BF3C-845D0C9D07F6}
+	EndGlobalSection
+EndGlobal
